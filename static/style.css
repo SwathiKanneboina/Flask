@@ -1,0 +1,76 @@
+body {
+    font-family: Arial,sans-serif;
+    background-color: #f4f6f8
+    margin-top: 100px;
+    padding: 0;
+}
+.container {
+    width: 60x;
+    margin: 40px auto;
+    background: white;
+    padding: 25px 0px 40px 0px;
+    bprder-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/*-----------------------------NAVIGATION BAR-------------------------------*/
+.nav a {
+    background: #007bff;
+    color: rgb(150, 8, 150);
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 5px;
+    transition: background0.35 ease;
+}
+.nav a:hover {
+    background: #f4f7f9;
+}
+
+
+/*---------------------------BUTTONS-------------------------------*/
+button {
+    background: #28a745;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radus: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: #218838;
+}
+
+
+/*--------------------------------FLASH MESSAGES-------------------------*/
+.flash {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+/*------SUCCESS MESSAGE------*/
+.flash.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* --------ERROR MESSAGE-------*/
+.flash.error {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+
+/*--------INFO MESSAGE--------*/
+.flash.info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solidc#bee5eb;
+}
